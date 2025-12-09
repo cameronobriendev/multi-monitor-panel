@@ -1,0 +1,17 @@
+{
+  "name": "Multi Monitor Panel",
+  "uuid": "multi-monitor-panel@cameronobriendev",
+  "description": "Mirror the GNOME top panel to external monitors with proper app indicator support. Features include: whitelist/blacklist filtering, fixed app indicator icons (no squishing), and Ubuntu background service filtering.\n\nBased on Multi Monitors Add-On by spin83 (https://github.com/spin83/multi-monitors-add-on) and Multi Monitor Bar by Frederyk Abryan (https://github.com/FrederykAbryan/multi-monitors-bar_fapv2). Licensed under GPL-2.0.",
+  "author": "Cameron O'Brien",
+  "url": "https://github.com/cameronobriendev/multi-monitor-panel",
+  "settings-schema": "org.gnome.shell.extensions.multi-monitor-panel",
+  "gettext-domain": "multi-monitor-panel",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "version": 1
+}
